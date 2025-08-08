@@ -37,7 +37,7 @@ The proxy preserves all request/response formats and supports **streaming** and 
 Clone the repo:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ollama-turbo-proxy.git
+git clone https://github.com/micheleminardidev/Ollama-Turbo-API-Proxy.git
 cd ollama-turbo-proxy
 ```
 Install dependencies:
